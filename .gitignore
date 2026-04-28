@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+*.log
+logs_v5/
+ppo_supply_chain_model_v5_best/
+
+# Large Data & Models (Ignored due to GitHub file size limits)
+ncr_corridor.graphml
+# ppo_supply_chain_model_v5.zip
+
+# Node.js
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+database/node_modules/
+dist/
+backend/dist/
+frontend/dist/
+.npm
+*.tsbuildinfo
+
+# Database
+database/.env
+
+# Frontend
+frontend/.env
+frontend/dist/
+
+# Backend
+backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# System
+CVS/
+.svn/
+.hg/
+.lock-wscript

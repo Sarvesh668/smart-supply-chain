@@ -1,0 +1,13 @@
+osmnx
+networkx
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+stable-baselines3[extra]
+gymnasium
+numpy
+scipy
+psycopg2-binary
+sqlalchemy
+websockets
